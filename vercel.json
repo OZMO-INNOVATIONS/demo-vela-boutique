@@ -1,0 +1,58 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "",
+  "outputDirectory": ".",
+  "cleanUrls": false,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/home", "destination": "/index.html", "permanent": true },
+    { "source": "/shop", "destination": "/pages/shop.html", "permanent": false },
+    { "source": "/new-arrivals", "destination": "/pages/new-arrivals.html", "permanent": false },
+    { "source": "/best-sellers", "destination": "/pages/best-sellers.html", "permanent": false },
+    { "source": "/dresses", "destination": "/pages/dresses.html", "permanent": false },
+    { "source": "/ethnic-wear", "destination": "/pages/ethnic-wear.html", "permanent": false },
+    { "source": "/western-wear", "destination": "/pages/western-wear.html", "permanent": false },
+    { "source": "/co-ord-sets", "destination": "/pages/co-ord-sets.html", "permanent": false },
+    { "source": "/tops", "destination": "/pages/tops.html", "permanent": false },
+    { "source": "/sarees", "destination": "/pages/sarees.html", "permanent": false },
+    { "source": "/party-wear", "destination": "/pages/party-wear.html", "permanent": false },
+    { "source": "/casual-wear", "destination": "/pages/casual-wear.html", "permanent": false },
+    { "source": "/accessories", "destination": "/pages/accessories.html", "permanent": false },
+    { "source": "/collections", "destination": "/pages/collections.html", "permanent": false },
+    { "source": "/product-details", "destination": "/pages/product-details.html", "permanent": false },
+    { "source": "/wishlist", "destination": "/pages/wishlist.html", "permanent": false },
+    { "source": "/cart", "destination": "/pages/cart.html", "permanent": false },
+    { "source": "/checkout", "destination": "/pages/checkout.html", "permanent": false },
+    { "source": "/account", "destination": "/pages/account.html", "permanent": false },
+    { "source": "/tracking", "destination": "/pages/tracking.html", "permanent": false },
+    { "source": "/about", "destination": "/pages/about.html", "permanent": false },
+    { "source": "/contact", "destination": "/pages/contact.html", "permanent": false },
+    { "source": "/faq", "destination": "/pages/faq.html", "permanent": false },
+    { "source": "/shipping-returns", "destination": "/pages/shipping-returns.html", "permanent": false },
+    { "source": "/privacy-policy", "destination": "/pages/privacy-policy.html", "permanent": false },
+    { "source": "/terms", "destination": "/pages/terms.html", "permanent": false }
+  ],
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    },
+    {
+      "source": "/(css|js)/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=3600, must-revalidate" }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+      ]
+    }
+  ]
+}
