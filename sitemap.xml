@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>/index.html</loc><priority>1.0</priority></url>
+  <url><loc>/pages/shop.html</loc><priority>0.9</priority></url>
+  <url><loc>/pages/new-arrivals.html</loc><priority>0.9</priority></url>
+  <url><loc>/pages/best-sellers.html</loc><priority>0.9</priority></url>
+  <url><loc>/pages/dresses.html</loc><priority>0.8</priority></url>
+  <url><loc>/pages/ethnic-wear.html</loc><priority>0.8</priority></url>
+  <url><loc>/pages/western-wear.html</loc><priority>0.8</priority></url>
+  <url><loc>/pages/co-ord-sets.html</loc><priority>0.8</priority></url>
+  <url><loc>/pages/tops.html</loc><priority>0.8</priority></url>
+  <url><loc>/pages/sarees.html</loc><priority>0.8</priority></url>
+  <url><loc>/pages/party-wear.html</loc><priority>0.8</priority></url>
+  <url><loc>/pages/casual-wear.html</loc><priority>0.8</priority></url>
+  <url><loc>/pages/accessories.html</loc><priority>0.8</priority></url>
+  <url><loc>/pages/collections.html</loc><priority>0.8</priority></url>
+  <url><loc>/pages/product-details.html</loc><priority>0.8</priority></url>
+  <url><loc>/pages/about.html</loc><priority>0.6</priority></url>
+  <url><loc>/pages/contact.html</loc><priority>0.6</priority></url>
+  <url><loc>/pages/faq.html</loc><priority>0.5</priority></url>
+  <url><loc>/pages/shipping-returns.html</loc><priority>0.5</priority></url>
+  <url><loc>/pages/privacy-policy.html</loc><priority>0.4</priority></url>
+  <url><loc>/pages/terms.html</loc><priority>0.4</priority></url>
+</urlset>
